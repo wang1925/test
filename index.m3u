@@ -1,0 +1,24 @@
+#EXTM3U
+
+#EXTINF:-1 tvg-id=“” tvg-name=“Test: Big Buck Bunny”
+group-title=“Test”,Big Buck Bunny
+https://test-streams.mux.dev/x36xhzz/x36xhzz.m3u8
+
+#EXTINF:-1 tvg-id=“” tvg-name=“Test: Tears Of Steel”
+group-title=“Test”,Tears Of Steel
+https://test-streams.mux.dev/tears-of-steel/playlist.m3u8
+
+#EXTINF:-1 tvg-id=“” tvg-name=“Test: Sintel” group-title=“Test”,Sintel
+https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/Sintel.m3u8
+
+#EXTINF:-1 tvg-id=“” tvg-name=“Test: Horizontal Test Card”
+group-title=“Test”,Test Card
+https://developers.google.com/web/fundamentals/media/hls/hls.m3u8
+
+#EXTINF:-1 tvg-id=“” tvg-name=“NASA TV UHD” group-title=“Public”,NASA
+UHD
+https://ntv1.akamaized.net/hls/live/2014075/NASA-NTV1-Public/master_2000.m3u8
+
+#EXTINF:-1 tvg-id=“” tvg-name=“DW English” group-title=“Public”,DW
+English
+https://dwstream1-lh.akamaihd.net/i/dwstream1_live@124409/master.m3u8
